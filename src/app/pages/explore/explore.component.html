@@ -1,0 +1,7 @@
+
+<div class="grid grid-cols-4 gap-4 ">
+    @for (item of gelleryitem; track $index) {
+<app-gallery-items [img]="item.products[0].thumbnail"  [title]="item.products[0].title"></app-gallery-items>
+
+    }
+</div>
